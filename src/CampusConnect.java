@@ -166,19 +166,19 @@ public class CampusConnect {
     /** True if already registered. */
     public static boolean checkDuplicateRegistration(boolean[] registered, int index) {
         // return registered[index]
-        return false; // TODO
+        return registered[index]; 
     }
 
     /** True if event has space. */
     public static boolean checkCapacity(int[] counts, int[] capacities, int index) {
         // return counts[index] < capacities[index]
-        return false; // TODO
+        return counts[index] < capacities[index]; 
     }
 
     /** Returns new point total. */
     public static int awardPoints(int totalPoints) {
         // return totalPoints + POINTS_PER_EVENT
-        return totalPoints; // TODO
+        return totalPoints + POINTS_PER_EVENT; 
     }
 
     // ================================================================
