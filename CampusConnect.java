@@ -65,7 +65,13 @@ public class CampusConnect {
         final int MAX_CAPACITY = 1000;
 
         for (int i = 0; i < eventNames.length; i++) {
-            eventNames[i] = JOptionPane.showInputDialog("Event " + (i + 1) + ": Enter the name");
+            do { 
+                eventNames[i] = JOptionPane.showInputDialog(
+                    "Event " + (i + 1) + ": Enter the Name");
+                if (eventNames[i] == null || eventNames[i].trim().isEmpty()) {
+                    JOptionPane.showMessageDialog(null, "Error: Please enter a valid event name.");
+                }
+            } while (eventNames[i] == null || eventNames[i].trim().isEmpty());
 
             // The category is picked by number, so the name is always spelled the same way
             int categoryChoice = readNumber("Event " + (i + 1) + ": Pick a category\n"
