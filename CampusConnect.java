@@ -287,10 +287,12 @@ public class CampusConnect {
                 topCount = cultural;
             }
 
-            JOptionPane.showMessageDialog(null, "My Summary\n\n"
+                JOptionPane.showMessageDialog(null, "My Summary\n\n"
                     + "Registered events:\n" + registeredList + "\n"
+                    + "Total registered events: " + registeredCount + "\n"
                     + "Total points: " + totalPoints + "\n"
                     + "Most common category: " + topCategory);
+            
         }
     }
 }
