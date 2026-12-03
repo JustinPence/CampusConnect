@@ -16,6 +16,11 @@ public class CampusConnect {
         int menuChoice = 0;
 
         // Event Setup: the user decides how many events there are
+        JOptionPane.showMessageDialog(null,
+                "Welcome to CampusConnect+!\n\n"
+                + "Explore campus events, register for activities,\n"
+                + "and earn reward points!");
+
         int numEvents = getNumberOfEvents();
 
         String[] eventNames = new String[numEvents];
